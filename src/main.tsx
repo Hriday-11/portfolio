@@ -9,3 +9,4 @@ AppRegistry.runApplication('App', {
   rootTag: document.getElementById('root'),
 });
 import { Analytics } from "@vercel/analytics/react";
+;
