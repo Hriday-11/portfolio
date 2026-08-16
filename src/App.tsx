@@ -1,5 +1,6 @@
 import React from 'react';
 import { View, StyleSheet, ScrollView } from 'react-native';
+import { Analytics } from '@vercel/analytics/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -29,6 +30,7 @@ export function App() {
         <Contact />
         <Footer />
       </ScrollView>
+      <Analytics />
     </View>
   );
 }
